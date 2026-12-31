@@ -1,0 +1,179 @@
+:root {
+  /* Palette — Warm Alabaster, Botanical Teal & Sunlit Terracotta */
+  --bg-canvas: #faf8f5;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f3efe9;
+  --bg-surface-hover: #f7f4ef;
+  --bg-sidebar: #f5f2ec;
+
+  --border: #e7e1d7;
+  --border-strong: #d5cdc0;
+
+  --text-primary: #1c2220;
+  --text-secondary: #5c5852;
+  --text-muted: #847e75;
+  --text-inverse: #ffffff;
+
+  --accent: #1b5e5a;
+  --accent-hover: #144946;
+  --accent-soft: #e6f1f0;
+  --accent-soft-text: #144946;
+
+  --warm: #c96a4b;
+  --warm-hover: #b2583b;
+  --warm-soft: #f9ebe5;
+
+  --success: #1f7a52;
+  --success-soft: #e6f4ed;
+  --warning: #b07318;
+  --warning-soft: #fbf2e1;
+  --danger: #b83b3b;
+  --danger-soft: #f9e8e8;
+  --info: #3a5d8c;
+  --info-soft: #e9eff7;
+
+  /* Category accents */
+  --cat-flights: #3a5d8c;
+  --cat-lodging: #7a528a;
+  --cat-food: #c96a4b;
+  --cat-transport: #1b5e5a;
+  --cat-activities: #2c7a5f;
+  --cat-shopping: #b07318;
+  --cat-other: #6e6a63;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Shape & Elevation */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(28, 34, 32, 0.04);
+  --shadow-sm: 0 2px 8px rgba(28, 34, 32, 0.06);
+  --shadow-md: 0 8px 24px rgba(28, 34, 32, 0.08);
+  --shadow-lg: 0 20px 48px rgba(28, 34, 32, 0.14);
+
+  /* Layout */
+  --sidebar-w: 256px;
+  --topbar-h: 64px;
+  --bottom-nav-h: 66px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 150ms var(--ease);
+  --t-med: 240ms var(--ease);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #121615;
+  --bg-surface: #1a201e;
+  --bg-surface-muted: #222927;
+  --bg-surface-hover: #252d2b;
+  --bg-sidebar: #161b19;
+
+  --border: #2a3330;
+  --border-strong: #394440;
+
+  --text-primary: #f1eee8;
+  --text-secondary: #b4afa6;
+  --text-muted: #848078;
+  --text-inverse: #121615;
+
+  --accent: #4aa39d;
+  --accent-hover: #5eb5af;
+  --accent-soft: #1b3634;
+  --accent-soft-text: #8ad6d1;
+
+  --warm: #e08262;
+  --warm-hover: #ea9679;
+  --warm-soft: #38231c;
+
+  --success: #4eb886;
+  --success-soft: #1a3327;
+  --warning: #e0a74b;
+  --warning-soft: #362a16;
+  --danger: #e26a6a;
+  --danger-soft: #381e1e;
+  --info: #6d98cf;
+  --info-soft: #1c2838;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.55);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
